@@ -57,7 +57,7 @@
     "yuanzui": null
   },
   "sync": {
-    "attempted_at": "2026-12-26T00:01:12.804Z",
+    "attempted_at": "2026-12-27T00:05:13.582Z",
     "checks": {
       "alishan": {
         "message": "已查閱官方公告或景點最新公告區，未見符合條件的新觀測；保留原紀錄。",
@@ -185,7 +185,7 @@
       }
     },
     "failed_sources": 20,
-    "run_id": "ada3a7a5-0cc1-4f8b-b7f5-3cb07e3ff966",
+    "run_id": "1fd99f7d-5aab-416a-8c89-b4c5769ef594",
     "successful_sources": 11
   }
 }
