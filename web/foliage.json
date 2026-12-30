@@ -73,7 +73,7 @@
     "yuanzui": null
   },
   "sync": {
-    "attempted_at": "2026-12-28T23:59:07.964Z",
+    "attempted_at": "2026-12-29T23:59:30.681Z",
     "checks": {
       "alishan": {
         "message": "查閱官方近期公告，未見可採用的新實況，保留原狀。",
@@ -164,7 +164,7 @@
         "status": "failed"
       },
       "shimen": {
-        "message": "官方網頁只核實一般季節；近期轉色未找到具有明確日期及範圍的官方原始網頁，維持原資料。",
+        "message": "桃園觀光網轉載社群貼文，頁面所列同步時間無法核實為原公告或觀測日期，不新增實況。",
         "status": "failed"
       },
       "smangus": {
@@ -201,7 +201,7 @@
       }
     },
     "failed_sources": 20,
-    "run_id": "3d69e8b8-7784-43ee-817d-5810c9b78887",
+    "run_id": "0acf2f49-6fa6-48c9-8a5e-2df12303886f",
     "successful_sources": 11
   }
 }
