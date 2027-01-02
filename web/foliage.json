@@ -73,7 +73,7 @@
     "yuanzui": null
   },
   "sync": {
-    "attempted_at": "2027-01-01T00:03:23.062Z",
+    "attempted_at": "2027-01-02T00:02:15.749Z",
     "checks": {
       "alishan": {
         "message": "查閱官方近期公告，未見可採用的新實況，保留原狀。",
@@ -201,7 +201,7 @@
       }
     },
     "failed_sources": 20,
-    "run_id": "b45cb55d-219a-4d38-83f0-52215dca35d3",
+    "run_id": "87f0b270-49b4-42ed-add1-c61fddec8878",
     "successful_sources": 11
   }
 }
